@@ -5,6 +5,8 @@ Evaluation code for various unsupervised automated metrics for NLG (Natural Lang
 It takes as input a hypothesis file, and one or more references files and outputs values of metrics.
 Rows across these files should correspond to the same example.
 
+Use the [examples](examples) to check the ordering of hypotheses and references before scoring a corpus. Count lines in each input, including empty lines, and compare the first and last pair by hand. The [metric implementation](nlgeval), [tests](test) and [dependencies](requirements.txt) belong to this checkout.
+
 ## Metrics ##
 - BLEU
 - METEOR
